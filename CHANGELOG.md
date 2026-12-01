@@ -1,6 +1,6 @@
 # CHANGELOG
 
-## future
+## v5.3.0
 ### New features
 - Add `formatc_args!`, `formatnc_args!` and `formatmc_args!` for allocation
   free formatting.

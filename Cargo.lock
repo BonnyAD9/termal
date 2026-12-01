@@ -942,7 +942,7 @@ checksum = "c1bbb9f3c5c463a01705937a24fdabc5047929ac764b2d5b9cf681c1f5041ed5"
 
 [[package]]
 name = "termal"
-version = "5.2.1"
+version = "5.3.0"
 dependencies = [
  "termal_core",
  "termal_proc",
@@ -950,7 +950,7 @@ dependencies = [
 
 [[package]]
 name = "termal_core"
-version = "5.2.1"
+version = "5.3.0"
 dependencies = [
  "base64",
  "bitflags",
@@ -967,7 +967,7 @@ dependencies = [
 
 [[package]]
 name = "termal_proc"
-version = "5.2.1"
+version = "5.3.0"
 dependencies = [
  "termal_core",
 ]
