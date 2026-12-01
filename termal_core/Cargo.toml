@@ -22,7 +22,7 @@ progress = []
 
 [dependencies]
 image = { version = "0.25.10", optional = true }
-litrs = { version = "1.0.1", features = ["proc-macro2"], optional = true }
+litrs = { version = "1.1.0", features = ["proc-macro2"], optional = true }
 place_macro = "1.1.0"
 proc-macro2 = { version = "1.0.107", optional = true }
 thiserror = "2.0.21"
